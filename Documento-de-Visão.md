@@ -20,3 +20,4 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |**o(a)**| O projeto Keys é uma aplicação|
 |**que**| identifica o servido e\ou aluno de posse das chaves e momento(data e hora) de entrega e devolução.|
 |**Diferente do**|método atual e manual|
+|**Nosso Produto**|é uma alternativa segura e eficiente para o controle de entrega/posse das chaves.|
