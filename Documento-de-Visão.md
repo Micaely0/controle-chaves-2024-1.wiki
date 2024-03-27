@@ -33,3 +33,4 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |**Necessidade**|**Prioridade**|**Interesses**|**Solução Atual**|**Solução Proposta**|
 |---------------|--------------|--------------|-----------------|--------------------|
 |Controle de posse das chaves|Alta|Manter o controle diário de entrada/saída das chaves.|Método manual e ineficiente.|Exercer uma gerência mais eficiente da posse de chaves com o auxílio de um software com maior confiabilidade que o sistema anterior.|
+|Notificar os responsáveis.|Alta|Informar os responsáveis sobre entrada/saída das chaves|Os responsáveis atual não recebem nenhuma notificação e não conseguem saber com quem está a chave.|Os responsáveis receberão uma notificação informando a entrada e saída das chaves, além de uma plataforma web para saber com quem está a chave.|
