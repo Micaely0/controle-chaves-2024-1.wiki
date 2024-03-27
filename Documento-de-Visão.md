@@ -1,10 +1,8 @@
 # 1. Introdução
 ## 1.1 Propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Projeto Keys.
-## 1.2 Escopo
-Texto do escopo
-## 1.3 Visão geral
-TEXTO 
+## 1.2 Escopo do Projeto
+O projeto consistirá na criação de um sistema de controle de posse de chaves que permitirá à administração da escola monitorar e gerenciar o acesso às chaves de diferentes áreas dentro do ambiente escolar. Isso será alcançado através da implementação de um software centralizado, associado a dispositivos físicos de segurança.
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
 TEXTO
