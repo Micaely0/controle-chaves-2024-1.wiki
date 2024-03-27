@@ -7,5 +7,8 @@ O projeto consistirá na criação de um sistema de controle de posse de chaves 
 ## 2.1 Oportunidade de Negócios
 TEXTO
 ## 2.2 Instrução do problema
-|O problema seria|PROBLEMA|
-|----------------|--------|
+|**O problema seria**|dificuldade de controlar a entrega\posse das chaves |
+|----------------|----------------------------------------------------|
+|**Que afeta**    |alunos e servidores |
+|**Cujo impacto é**|a limpeza dos laboratórios, aulas |
+|**e uma boa solução seria**|Uma aplicação web para  cadastro das entregas e posse das chaves|
