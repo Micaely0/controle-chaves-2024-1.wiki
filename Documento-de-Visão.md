@@ -5,7 +5,7 @@ Este documento tem como objetivo definir e organizar as características sobre o
 O projeto consistirá na criação de um sistema de controle de posse de chaves que permitirá à administração da escola monitorar e gerenciar o acesso às chaves de diferentes áreas dentro do ambiente escolar. Isso será alcançado através da implementação de um software centralizado, associado a dispositivos físicos de segurança.
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-TEXTO
+Em um ambiente onde a segurança é primordial, cada entrega de chave requer um controle minucioso. Nossa aplicação web oferece uma plataforma centralizada, onde cada solicitação, entrega e devolução de chaves são registradas de forma sistemática. Adeus aos registros em papel propensos a erros e à confusão de comunicação. Com a nossa solução, cada passo é digitalizado, rastreável e facilmente acessível.
 ## 2.2 Instrução do problema
 |**O problema seria**|dificuldade de controlar a entrega\posse das chaves |
 |----------------|----------------------------------------------------|
