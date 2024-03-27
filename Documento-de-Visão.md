@@ -12,3 +12,11 @@ TEXTO
 |**Que afeta**    |alunos e servidores |
 |**Cujo impacto é**|a limpeza dos laboratórios, aulas |
 |**e uma boa solução seria**|Uma aplicação web para  cadastro das entregas e posse das chaves|
+
+## 2.3 Instrução de posição do produto
+|**Para**| os servidores e alunos |
+|--------|------------------------|
+|**Que**| necessitam de uma ferramenta para o controle das entregas e posse das chaves|
+|**o(a)**| O projeto Keys é uma aplicação|
+|**que**| identifica o servido e\ou aluno de posse das chaves e momento(data e hora) de entrega e devolução.|
+|**Diferente do**|método atual e manual|
