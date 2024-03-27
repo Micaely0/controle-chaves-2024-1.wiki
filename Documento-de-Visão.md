@@ -20,12 +20,16 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |**que**| identifica o servido e\ou aluno de posse das chaves e momento(data e hora) de entrega e devolução.|
 |**Diferente do**|método atual e manual|
 |**Nosso Produto**|é uma alternativa segura e eficiente para o controle de entrega/posse das chaves.|
-#3 Descrições da parte interessada
-##3.1 Resumo da parte interessada
+
+# 3 Descrições da parte interessada
+## 3.1 Resumo da parte interessada
+
 |**Nome**|**Descrição**|Responsabilidades|
 |--------|-------------|-----------------|
 |**Equipe de Desenvolvimento**|Estudantes do instituto federal campus angical-PI|Desenvolver e Implementar o software.|
 |**Equipe de Gestão de Projeto**|Estudantes do instituto federal campus angical-PI|Desenvolver e Implementar o software.|
 |**Clientes**|Gestão de ensino|Disponibilizar informações sobre as chaves|
-#3.2 Principais necessidades da parte interessada
-
+# 3.2 Principais necessidades da parte interessada
+|**Necessidade**|**Prioridade**|**Interesses**|**Solução Atual**|**Solução Proposta**|
+|---------------|--------------|--------------|-----------------|--------------------|
+|Controle de posse das chaves|Alta|Manter o controle diário de entrada/saída das chaves.|Método manual e ineficiente.|Exercer uma gerência mais eficiente da posse de chaves com o auxílio de um software com maior confiabilidade que o sistema anterior.|
