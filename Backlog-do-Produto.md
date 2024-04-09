@@ -7,3 +7,7 @@
 |US04|Como professor, gostaria de cancelar uma autorização e receber uma confirmação da operação.|
 |US05|Como professor, gostaria de gerar uma autorização temporária e receber a confirmação da operação.|
 |US06|Como professor, gostaria de "pegar uma chave" e espero uma confirmação da operação.|
+|US07|Como aluna, gostaria de sabe com quem está a chave.|
+|US08|Como aluna, gostaria de pedir autorização e receber de forma rápida a confirmação.|
+|US09|Como vigilante, gostaria de ter acesso de uma forma organizada.|
+|US10|Como vigilante, gostaria de saber se quem vai pegar a chave realmente está autorizado.
