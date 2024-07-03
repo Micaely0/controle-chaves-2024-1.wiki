@@ -9,3 +9,17 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## ## ## 2.1 Atores de Casos de Uso
 |Ator| Descrição|
 |----|----------|
+|Usuário| É o perfil comum de acesso ao sistema: alunos, terceirizados.|
+|Servidor|Docentes e técnicos administrativos|
+|Vigilante|perfil responsável por gerenciar posse das chaves.|
+# 2.2 Descrições de Casos de Uso
+|Caso de uso|Descrição|
+|-----------|---------|
+|Solicitar a posse da chave|O usuário pode fazer a solicitação acessando o sistema ou presencial.
+|Cadastrar posse das chaves|O vigilante fica responsável pelo cadastramento de todas as chaves no sistema
+|Consultar posse da chave|Verificar com quem está a chave e saber se ela está disponível.
+|Manter chave|
+|Retirar posse das chaves|O vigilante consegue retirar o acesso a chave|
+|Transferir posse das chaves|
+|Autorizar posse da chave|
+
