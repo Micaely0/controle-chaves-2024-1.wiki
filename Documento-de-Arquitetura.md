@@ -15,11 +15,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2.2 Descrições de Casos de Uso
 |Caso de uso|Descrição|
 |-----------|---------|
-|Solicitar a posse da chave|O usuário pode fazer a solicitação acessando o sistema ou presencial.
-|Cadastrar posse das chaves|O vigilante fica responsável pelo cadastramento de todas as chaves no sistema
-|Consultar posse da chave|Verificar com quem está a chave e saber se ela está disponível.
-|Manter chave|
-|Retirar posse das chaves|O vigilante consegue retirar o acesso a chave|
-|Transferir posse das chaves|
-|Autorizar posse da chave|
+|Solicitar a posse da chave|Fazer a solicitação acessando o sistema ou presencial. |
+|Cadastrar posse das chave| Cadastrar a entrega da chave para o usuário.|
+|Consultar posse da chave|Verificar com quem está a chave e saber se ela está disponível.|
+|Manter chave|Permite cadastrar, deletar, atualizar. |
+|Retirar posse das chave|Cadastrar a devolução da chave informando data e hora.|
+|Transferir posse das chave|Transferir a posse da chave para outra pessoa. |
+|Autorizar posse da chave|Liberar o acesso da posse da chave |
 
