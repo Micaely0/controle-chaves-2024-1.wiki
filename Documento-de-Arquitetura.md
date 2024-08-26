@@ -25,10 +25,18 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 #3. Visão lógica
 ## 3.1 Classes
 ![Cópia do Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/459dd361-aef0-492b-bb8b-18d3fada869f)
-##3.2 Colaboração entre Classes
+## 3.2 Colaboração entre Classes
 O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
-###3.2.1 Cartão CRC
+### 3.2.1 Cartão CRC
 ![Captura de tela de 2024-08-26 16-38-58](https://github.com/user-attachments/assets/3aeff3b8-ef37-4663-8627-928f41b407eb)
-###3.2.2 Lógica das Responsabilidades
-**Classe**:
-
+### 3.2.2 Lógica das Responsabilidades
+**Classe**:Posse 
+**Responsabilidades**: cadastrar() - Cadastrar a posse de uma chavepara um usuário.
+- Verificar se o usuário(matrícula) existe.
+- Criar objeto usuário
+- Verificar se a chave(código) existe.
+- Criar objeto chave.
+- Verificar se a chave está disponível.
+- verificar se o usuário tem autorização.
+- Add data de entrega da chave
+- Mudar a chave para indisponível.
