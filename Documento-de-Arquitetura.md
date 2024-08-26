@@ -22,4 +22,13 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Retirar posse das chave|Cadastrar a devolução da chave informando data e hora.|
 |Transferir posse das chave|Transferir a posse da chave para outra pessoa. |
 |Autorizar posse da chave|Liberar o acesso da posse da chave |
+#3. Visão lógica
+## 3.1 Classes
+![Cópia do Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/459dd361-aef0-492b-bb8b-18d3fada869f)
+##3.2 Colaboração entre Classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+###3.2.1 Cartão CRC
+![Captura de tela de 2024-08-26 16-38-58](https://github.com/user-attachments/assets/3aeff3b8-ef37-4663-8627-928f41b407eb)
+###3.2.2 Lógica das Responsabilidades
+**Classe**:
 
