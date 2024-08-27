@@ -54,7 +54,13 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Exibir os dados da chave que está de posse de usuário.
 
 **Responsabilidade**: emAberto() - Listar todas as chaves não devolvidas.
+- Filtrar as posses que não tem data de devolução registradas.
+- Retornaras as posses que estão em aberto. 
 
 **Responsabilidade**: Notificação() - Gerar uma notificação para todos os usuários que não devolveram a chave.
+- Verificar as datas de devolução que já acabaram o prazo, e enviar uma notificação como lembrete.
 
 **Responsabilidade**: Transferir a posse de uma chave para outro usuário.
+- Verificar com quem está a posse.
+- Verificar quem vai está precisando da chave.
+- Transfe
