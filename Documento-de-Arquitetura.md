@@ -63,4 +63,4 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 **Responsabilidade**: Transferir a posse de uma chave para outro usuário.
 - Verificar com quem está a posse.
 - Verificar quem vai está precisando da chave.
-- Transfe
+- fazer a transferência de posse.
