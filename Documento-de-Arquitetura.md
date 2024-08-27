@@ -37,11 +37,14 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Verificar se a chave(código) existe.
 - Criar objeto chave.
 - Verificar se a chave está disponível.
-- verificar se o usuário tem autorização.
+- Verificar se o usuário tem autorização.
+- Validar usuário com senha.
 - Add data de entrega da chave.
 - Mudar a chave para indisponível.
 
 **Responsabilidades**: devolver() - Retirar a posse da chave de um usuário.
-- Cadastrar dados de devolução da chave.
+- Verificar se a chave(código) existe.
+- Add data de devolução da chave.
 - Mudar a chave para disponível.
-**Responsabilidade**: 
+
+**Responsabilidade**: emAberto() - 
